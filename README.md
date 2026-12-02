@@ -1,7 +1,6 @@
 # Hi there , I'm Sumaya Abdi
 
 ### Full-Stack Software Engineer & AI Practitioner passionate about building secure, data-driven applications
-- **Currently pursuing:** Diploma in Information Technology at Akirachix
 - **Focus Areas:** Machine Learning, API Security, Database Architecture, and NLP
 - **Based in:** Nairobi, Kenya
 
